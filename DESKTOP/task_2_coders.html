@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mənim Saytım</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <style>
+        /* Footer üçün sadə stillər */
+        .my-footer {
+            background-color: #343a40;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+        
+        .footer-link {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+        
+        .footer-link:hover {
+            color: white;
+        }
+        
+        /* Kiçik əlavə stillər */
+        body {
+            padding-top: 60px;
+        }
+        
+        .hero {
+            background-color: #007bff;
+            color: white;
+            padding: 60px 0;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mənim Saytım</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Ana Səhifə</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Haqqımızda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Xidmətlər</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Əlaqə</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero text-center" id="home">
+        <div class="container">
+            <h1>Xoş Gəlmisiniz</h1>
+            <p class="lead">Bu mənim ilk Bootstrap layihəmdir</p>
+            <a href="#about" class="btn btn-light btn-lg">Ətraflı</a>
+        </div>
+    </section>
+
+    <!-- Haqqımızda -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto text-center">
+                    <h2>Haqqımızda</h2>
+                    <p>Biz kiçik bir komandayıq və web development öyrənirik. Bootstrap istifadə edərək gözəl saytlar düzəldirik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Xidmətlər - Cards -->
+    <section class="py-5 bg-light" id="services">
+        <div class="container">
+            <h2 class="text-center mb-5">Xidmətlərimiz</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Web Dizayn</h5>
+                            <p class="card-text">Modern və responsive web saytları hazırlayırıq.</p>
+                            <a href="#" class="btn btn-primary">Ətraflı</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Mobil App</h5>
+                            <p class="card-text">Mobil tətbiqlər hazırlayırıq və dəstək veririk.</p>
+                            <a href="#" class="btn btn-primary">Ətraflı</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Konsultasiya</h5>
+                            <p class="card-text">Texnoloji məsələlərdə sizə kömək edirik.</p>
+                            <a href="#" class="btn btn-primary">Ətraflı</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Custom -->
+    <footer class="my-footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Əlaqə</h5>
+                    <p>Bakı, Azərbaycan<br>
+                    Tel: +994 50 123 45 67<br>
+                    Email: info@menisaytim.az</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Keçidlər</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="footer-link">Ana Səhifə</a></li>
+                        <li><a href="#about" class="footer-link">Haqqımızda</a></li>
+                        <li><a href="#services" class="footer-link">Xidmətlər</a></li>
+                        <li><a href="#contact" class="footer-link">Əlaqə</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Sosial Media</h5>
+                    <a href="#" class="footer-link me-3">Facebook</a>
+                    <a href="#" class="footer-link me-3">Instagram</a>
+                    <a href="#" class="footer-link">LinkedIn</a>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 Mənim Saytım. Bütün hüquqlar qorunur.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    
+</body>
+</html>
